@@ -28,7 +28,7 @@ jobs:
 
       - name: build
         env:
-            BASE_PATH: 'JavierArnao.github.io'
+            BASE_PATH: '/JavierArnao.github.io'
         run: |
             npm run build
 
