@@ -60,8 +60,8 @@
                 <span class="poppins text-violet-400">Aerospace Engineer</span>
             </h2>
             <p class="text-base sm:text-lg md:text-xl">
-                My <span class="text-violet-400">favorite tech</span> includes JMATLAB, CATIA, HyperMesh, OptiStruct, FlightStream, 
-                Solid Edge, ABAQUS, ANSYS, Nastran, Proosis, MISES, 3D Experience, GasTurb, CyclePad, XFLR5, Paraview, VAMPzero, VPM, C and AMPL! 
+                My <span class="text-violet-400">favorite tech</span> includes Matlab, Catia, HyperMesh, OptiStruct, FlightStream, 
+                Solid Edge, Abaqus, Ansys, Nastran, Proosis, Mises, 3D Experience, GasTurb, CyclePad, XFLR5, Paraview, VAMPzero, VPM, C and AMPL! 
             </p>
             <a 
                 class="blueShadow mx-auto lg:mr-auto lg:ml-0 text-base sm:text-lg md:text-xl poppins relative overflow-hidden px-6 py-3 group 
